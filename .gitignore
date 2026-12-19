@@ -1,0 +1,21 @@
+# data and large artifacts (KITTI is licensed CC BY-NC-SA 3.0: do not redistribute it)
+data/*
+!data/README.md
+*.mp4
+*.avi
+*.png
+*.jpg
+*.pt
+*.pth
+runs/
+*.csv
+*.zip
+
+# notebooks / python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# misc
+.env
+.DS_Store
